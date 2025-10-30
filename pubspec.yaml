@@ -1,0 +1,49 @@
+name: arcultural
+description: ARCultural - Nusantara Budaya dalam Genggaman
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  mobile_scanner: ^7.1.3
+  model_viewer_plus: ^1.9.3
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/img/splash.png
+    - assets/img/ARCultural.png
+    - assets/img/Artikel.png
+    - assets/img/batik.png
+    - assets/img/crown.png
+    - assets/img/diamond.png
+    - assets/img/Gmail.png
+    - assets/img/logoHomepage.png
+    - assets/img/LogoTangan.png
+    - assets/img/LogoTari.png
+    - assets/img/menuputripukes.png
+    - assets/img/menuRumahAdat.png
+    - assets/img/subscribe.png
+    - assets/img/motif.png
+    - assets/img/nari.png
+    - assets/img/logo_ARCultural.png
+    - assets/img/pengantin.png
+    - assets/img/google_icon.png
+    - assets/3d/
+    - assets/ebook/
+
