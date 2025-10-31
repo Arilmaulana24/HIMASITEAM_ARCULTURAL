@@ -3,6 +3,7 @@ import 'edit_profil.dart';
 import 'subscription.dart';
 import 'notification_page.dart';
 import 'scan.dart';
+import 'Privacy.dart';
 
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});
@@ -296,25 +297,8 @@ class _ProfilePageState extends State<ProfilePage> {
                               horizontal: 16,
                               vertical: 12,
                             ),
-                            decoration: BoxDecoration(
-                              color: const Color(0xFF650109),
-                              borderRadius: BorderRadius.circular(8),
-                            ),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: const [
-                                Icon(Icons.qr_code_scanner, color: Colors.white, size: 16),
-                                SizedBox(width: 8),
-                                Text(
-                                  'Scan',
-                                  style: TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 14,
-                                    fontWeight: FontWeight.bold,
-                                  ),
-                                ),
-                              ],
-                            ),
+                            
+                            
                           ),
                         ),
                       ],
@@ -359,7 +343,12 @@ class _ProfilePageState extends State<ProfilePage> {
             icon: Icons.privacy_tip,
             title: 'Privacy Policy',
             onTap: () {
-              // Navigate to privacy policy
+              Navigator.push(
+            context,
+            MaterialPageRoute<void>(
+              builder: (context) => const Privacy(),
+            ),
+          );
             },
           ),
           const SizedBox(height: 30),
@@ -451,8 +440,8 @@ class _ProfilePageState extends State<ProfilePage> {
       decoration: const BoxDecoration(
         color: Color(0xFF650109),
         borderRadius: BorderRadius.only(
-          topLeft: Radius.circular(30),
-          topRight: Radius.circular(30),
+          topLeft: Radius.circular(0),
+          topRight: Radius.circular(0),
         ),
       ),
       child: Stack(

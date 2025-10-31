@@ -11,9 +11,9 @@ class NotificationPage extends StatefulWidget {
 }
 
 class _NotificationPageState extends State<NotificationPage> {
-  int _selectedIndex = 1; // Notification is selected
+  int _selectedIndex = 1; 
 
-  // Sample notification data
+  
   final List<Map<String, String>> notifications = [
     {
       'email': 'Emailku@gmail.com',
@@ -43,8 +43,8 @@ class _NotificationPageState extends State<NotificationPage> {
   ];
 
   double _getHeaderHeight() {
-    // Calculate header height: padding + logo
-    return 40 + 150 + 40; // approximately 230
+    
+    return 40 + 150 + 40; 
   }
 
   @override
@@ -71,7 +71,7 @@ class _NotificationPageState extends State<NotificationPage> {
                 ),
               ],
             ),
-            // Notification Container positioned at header border
+            
             Positioned(
               top: _getHeaderHeight() - 25,
               left: 0,
@@ -147,7 +147,7 @@ class _NotificationPageState extends State<NotificationPage> {
       padding: const EdgeInsets.symmetric(vertical: 40, horizontal: 24),
       child: Stack(
         children: [
-          // Back button at top left
+          
           Positioned(
             left: 0,
             top: 0,
@@ -198,10 +198,10 @@ class _NotificationPageState extends State<NotificationPage> {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          // Ornamen kiri
+          
           _buildCurve(true),
           const SizedBox(width: 8),
-          // Icon tengah
+      
           Container(
             padding: const EdgeInsets.all(8),
             decoration: BoxDecoration(
@@ -216,7 +216,7 @@ class _NotificationPageState extends State<NotificationPage> {
             ),
           ),
           const SizedBox(width: 8),
-          // Ornamen kanan
+          
           _buildCurve(false),
         ],
       ),
@@ -252,7 +252,7 @@ class _NotificationPageState extends State<NotificationPage> {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Gmail Icon
+          
           Container(
             width: 32,
             height: 32,
@@ -281,7 +281,7 @@ class _NotificationPageState extends State<NotificationPage> {
             ),
           ),
           const SizedBox(width: 12),
-          // Notification content
+      
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -317,8 +317,8 @@ class _NotificationPageState extends State<NotificationPage> {
       decoration: BoxDecoration(
         color: const Color(0xFF650109),
         borderRadius: const BorderRadius.only(
-          topLeft: Radius.circular(20),
-          topRight: Radius.circular(20),
+          topLeft: Radius.circular(0),
+          topRight: Radius.circular(0),
         ),
         boxShadow: [
           BoxShadow(
@@ -442,7 +442,7 @@ class _NotificationPageState extends State<NotificationPage> {
   }
 }
 
-// Custom Painter untuk ornamen dekoratif
+
 class OrnamePainter extends CustomPainter {
   final bool isLeft;
 
@@ -496,14 +496,13 @@ class OrnamePainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
 
-// Custom Painter untuk Gmail Logo
+
 class GmailLogoPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final Paint paint = Paint()..style = PaintingStyle.fill;
 
-    // Simplified Gmail M logo with colors
-    // Red part (top left)
+   
     paint.color = const Color(0xFFEA4335);
     Path redPath = Path()
       ..moveTo(size.width * 0.5, size.height * 0.3)
@@ -530,7 +529,7 @@ class GmailLogoPainter extends CustomPainter {
       ..close();
     canvas.drawPath(yellowPath, paint);
 
-    // Green part (bottom right)
+    
     paint.color = const Color(0xFF34A853);
     Path greenPath = Path()
       ..moveTo(size.width * 0.9, size.height * 0.6)
@@ -539,7 +538,7 @@ class GmailLogoPainter extends CustomPainter {
       ..close();
     canvas.drawPath(greenPath, paint);
 
-    // White center envelope
+    
     paint.color = Colors.white;
     Path whitePath = Path()
       ..moveTo(size.width * 0.35, size.height * 0.65)

@@ -42,7 +42,7 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  // Animated logo
+                
                   TweenAnimationBuilder(
                     tween: Tween<double>(begin: 0, end: 1),
                     duration: const Duration(milliseconds: 800),
@@ -104,17 +104,17 @@ class _LoginPageState extends State<LoginPage> {
         _isLoading = true;
       });
 
-      // Tampilkan loading dialog
+      
       _showLoadingDialog(context);
 
-      // Simulasi proses login selama 5 detik
+      
       await Future.delayed(const Duration(seconds: 5));
 
-      // Tutup loading dialog
+      
       if (mounted) {
         Navigator.of(context).pop();
         
-        // Navigate ke HomePage
+        
         Navigator.pushReplacement(
           context,
           PageRouteBuilder(
@@ -160,7 +160,7 @@ class _LoginPageState extends State<LoginPage> {
               Image.asset('assets/img/google_icon.png', width: 60, height: 60),
               const SizedBox(height: 20),
               const Text(
-                'Apakah Anda ingin melanjutkan login dengan akun Google?',
+                'Login Google',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 14, color: Colors.black87),
               ),
@@ -209,19 +209,20 @@ class _LoginPageState extends State<LoginPage> {
       backgroundColor: const Color(0xFF650109),
       body: Column(
         children: [
-          // Top decorative section with dark red background
+          
           ClipRRect(
             borderRadius: const BorderRadius.only(
               bottomLeft: Radius.circular(30),
               bottomRight: Radius.circular(30),
             ),
             child: Container(
-              height: 370,
+              height: 400,
               width: double.infinity,
               decoration: const BoxDecoration(
                 color: Color(0xFF650109),
                 image: DecorationImage(
                   image: AssetImage('assets/img/motif.png'),
+                  
                   fit: BoxFit.fill,
                   opacity: 1,
                   repeat: ImageRepeat.repeat,
@@ -229,14 +230,13 @@ class _LoginPageState extends State<LoginPage> {
               ),
               child: Stack(
                 children: [
-                  // Logo ARCultural di pojok kiri atas
+                  
                   Positioned(
                     top: 0,
                     left: 20,
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        // Logo ARCultural
                         Image.asset(
                           'assets/img/logo_ARCultural.png',
                           height: 200,
@@ -247,7 +247,7 @@ class _LoginPageState extends State<LoginPage> {
                       ],
                     ),
                   ),
-                  // Gambar pengantin di pojok kanan - menempel di atas container putih
+                  
                   Positioned(
                     bottom: -40,
                     right: 20,
@@ -262,10 +262,10 @@ class _LoginPageState extends State<LoginPage> {
             ),
           ),
 
-          // Spacer to push white container down - dikurangi agar menempel dengan gambar pengantin
+          
           const SizedBox(height: 0),
 
-          // Main login container - fills to bottom
+          
           Expanded(
             child: Container(
               decoration: const BoxDecoration(
@@ -286,7 +286,7 @@ class _LoginPageState extends State<LoginPage> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        // LOGIN Title
+                      
                         const Text(
                           'LOGIN',
                           style: TextStyle(
@@ -298,7 +298,7 @@ class _LoginPageState extends State<LoginPage> {
 
                         const SizedBox(height: 20),
 
-                        // Username Field
+                        
                         const Text(
                           'Username',
                           style: TextStyle(
@@ -344,7 +344,7 @@ class _LoginPageState extends State<LoginPage> {
 
                         const SizedBox(height: 15),
 
-                        // Password Field
+                        
                         const Text(
                           'Password',
                           style: TextStyle(
@@ -408,7 +408,7 @@ class _LoginPageState extends State<LoginPage> {
 
                         const SizedBox(height: 40),
 
-                        // Login Button
+                    
                         Center(
                           child: Container(
                             decoration: BoxDecoration(
@@ -450,7 +450,7 @@ class _LoginPageState extends State<LoginPage> {
 
                         const SizedBox(height: 40),
 
-                        // Separator with "Masuk Dengan"
+                        
                         Row(
                           children: [
                             Expanded(
@@ -524,7 +524,7 @@ class _LoginPageState extends State<LoginPage> {
                               );
                             },
                             child: const Text(
-                              'Register Now ?',
+                              'Daftar Sekarang ?',
                               style: TextStyle(
                                 color: Colors.black,
                                 fontSize: 14,

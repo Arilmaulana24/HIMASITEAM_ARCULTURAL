@@ -11,6 +11,7 @@ import 'language.dart';
 import 'notif_setting.dart';
 import 'permission.dart';
 import 'subscription.dart';
+import 'Privacy.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -40,6 +41,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
       ),
       home: const SplashScreen(),
+      // Router Page Navigasi
       routes: {
         '/splash': (context) => const SplashScreen(),
         '/login': (context) => const LoginPage(),
@@ -52,6 +54,7 @@ class MyApp extends StatelessWidget {
         '/language': (context) => const LanguagePage(),
         '/notif_setting': (context) => const NotifSettingPage(),
         '/permission': (context) => const PermissionPage(),
+        '/privacy': (context) => const Privacy(),
       },
     );
   }

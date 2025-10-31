@@ -12,7 +12,7 @@ class SubscriptionPage extends StatefulWidget {
 }
 
 class _SubscriptionPageState extends State<SubscriptionPage> {
-  int _selectedIndex = 3; // Subscription is selected
+  int _selectedIndex = 3; 
 
   @override
   Widget build(BuildContext context) {
@@ -110,19 +110,14 @@ class _SubscriptionPageState extends State<SubscriptionPage> {
         image: const DecorationImage(
           image: AssetImage('assets/img/batik.png'),
           fit: BoxFit.cover,
-          opacity: 0.95,
+          opacity: 1,
         ),
         borderRadius: const BorderRadius.only(
-          bottomLeft: Radius.circular(30),
-          bottomRight: Radius.circular(30),
+          bottomLeft: Radius.circular(40),
+          bottomRight: Radius.circular(40),
         ),
         boxShadow: [
-          BoxShadow(
-            color: Colors.black.withOpacity(0.15),
-            blurRadius: 4,
-            offset: const Offset(0, 6),
-            spreadRadius: 0,
-          ),
+          
         ],
       ),
       padding: const EdgeInsets.all(24),
@@ -163,37 +158,10 @@ class _SubscriptionPageState extends State<SubscriptionPage> {
           ),
           const SizedBox(height: 20),
           // Main message
-          const Text(
-            'Nikmati pengalaman budaya Nusantara tanpa batas dengan ARCultural Premium!',
-            textAlign: TextAlign.left,
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: 20,
-              fontWeight: FontWeight.bold,
-              height: 1.3,
-            ),
-          ),
+          
           const SizedBox(height: 16),
           // Limited offer badge
-          Row(
-            mainAxisAlignment: MainAxisAlignment.start,
-            children: const [
-              Icon(
-                Icons.notifications,
-                color: Colors.white,
-                size: 18,
-              ),
-              SizedBox(width: 8),
-              Text(
-                'Tawaran waktu terbatas',
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: 14,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-            ],
-          ),
+          
         ],
       ),
     );
@@ -468,8 +436,8 @@ class _SubscriptionPageState extends State<SubscriptionPage> {
       decoration: BoxDecoration(
         color: const Color(0xFF650109),
         borderRadius: const BorderRadius.only(
-          topLeft: Radius.circular(20),
-          topRight: Radius.circular(20),
+          topLeft: Radius.circular(0),
+          topRight: Radius.circular(0),
         ),
         boxShadow: [
           BoxShadow(

@@ -65,10 +65,10 @@ class _HomePageState extends State<HomePage> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Logo Section (Left aligned)
+        
           _buildLogo(),
           const SizedBox(height: 24),
-          // Search Bar
+          
           _buildSearchBar(),
         ],
       ),
@@ -268,7 +268,7 @@ class _HomePageState extends State<HomePage> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const Text(
-            'Beberapa Pilihan',
+            ' Pilihan Cerita',
             style: TextStyle(
               fontSize: 22,
               fontWeight: FontWeight.w900,
@@ -799,8 +799,8 @@ class _HomePageState extends State<HomePage> {
       decoration: BoxDecoration(
         color: const Color(0xFF650109),
         borderRadius: const BorderRadius.only(
-          topLeft: Radius.circular(20),
-          topRight: Radius.circular(20),
+          topLeft: Radius.circular(0),
+          topRight: Radius.circular(0),
         ),
         boxShadow: [
           BoxShadow(

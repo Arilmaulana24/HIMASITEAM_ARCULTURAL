@@ -56,7 +56,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
       ),
       child: Stack(
         children: [
-          // Status Bar
+        
           Positioned(
             top: 10,
             left: 20,
@@ -88,7 +88,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
               ],
             ),
           ),
-          // Back arrow and Setting Profile text
+          
           Positioned(
             top: 50,
             left: 20,
@@ -116,7 +116,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
               ],
             ),
           ),
-          // Logo ARCultural di pojok kanan atas
+          
           Positioned(
             top: 50,
             right: 0,
@@ -133,14 +133,14 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
               ],
             ),
           ),
-          // Profile info di bagian bawah header
+          
           Positioned(
             bottom: 40,
             left: 40,
             right: 20,
             child: Row(
               children: [
-                // Profile Picture Placeholder
+              
                 Container(
                   width: 60,
                   height: 60,
@@ -152,7 +152,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
                   child: const Icon(Icons.edit, color: Colors.white, size: 30),
                 ),
                 const SizedBox(width: 15),
-                // Profile Info
+              
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -190,7 +190,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 20),
       child: Column(
         children: [
-          // Notification Settings Title
+          
           const Text(
             'Notification Settings',
             style: TextStyle(
@@ -200,7 +200,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
             ),
           ),
           const SizedBox(height: 15),
-          // Notification Options
+        
           _buildNotifOption(
             'Aktifkan untuk menerima semua notifikasi dari aplikasi.',
             _allNotifications,
@@ -241,7 +241,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
             },
           ),
           const SizedBox(height: 20),
-          // Simpan Button
+          
           Row(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
@@ -342,7 +342,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
       child: Stack(
         clipBehavior: Clip.none,
         children: [
-          // Background motif
+          
           Container(
             decoration: const BoxDecoration(
               color: Color(0xFF650109),
@@ -368,13 +368,13 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
               _buildNavItem(Icons.person, 'Profil', 4),
             ],
           ),
-          // Scan Button (Center)
+          
           Positioned(
             top: -25,
             left: MediaQuery.of(context).size.width / 2 - 35,
             child: GestureDetector(
               onTap: () {
-                // Navigate to scan page
+                
               },
               child: Container(
                 width: 70,
@@ -430,7 +430,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
     );
   }
 
-  // Function to show notification settings confirmation dialog
+  
   void _showNotifSettingDialog() {
     showDialog(
       context: context,
@@ -451,7 +451,7 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
           actions: [
             TextButton(
               onPressed: () {
-                Navigator.of(context).pop(); // Close dialog
+                Navigator.of(context).pop(); 
               },
               child: const Text(
                 'Batal',
@@ -460,8 +460,8 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
             ),
             ElevatedButton(
               onPressed: () {
-                Navigator.of(context).pop(); // Close dialog
-                _performNotifSetting(); // Perform notification settings save
+                Navigator.of(context).pop(); 
+                _performNotifSetting(); 
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF650109),
@@ -484,9 +484,9 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
     );
   }
 
-  // Function to perform notification settings save
+  
   void _performNotifSetting() {
-    // Show loading indicator
+    
     showDialog(
       context: context,
       barrierDismissible: false,
@@ -505,15 +505,15 @@ class _NotifSettingPageState extends State<NotifSettingPage> {
       },
     );
 
-    // Simulate notification settings save process
+    
     Future.delayed(const Duration(seconds: 2), () {
       if (mounted) {
-        Navigator.of(context).pop(); // Close loading dialog
+        Navigator.of(context).pop(); 
 
-        // Navigate back to profile setting
+        
         Navigator.pop(context);
 
-        // Show success message
+        
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
             content: Text('Pengaturan notifikasi berhasil disimpan!'),
